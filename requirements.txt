@@ -1,0 +1,9 @@
+transformers>=4.44.0
+torch>=2.1.0
+pythainlp>=5.0.0
+dateparser>=1.2.0
+pandas>=2.2.0
+streamlit>=1.33.0
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+feedparser>=6.0.10
